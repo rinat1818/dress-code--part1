@@ -1,0 +1,36 @@
+button {
+    cursor: pointer;
+    background-color: var(--clr2bg);
+    margin: 0.5em;
+    border: 0;
+    padding: 0.5em 0.8em;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: var(--clr2);
+    color: white;
+    transition: 0.3s;
+}
+
+input:focus {
+    background-color: var(--clr1bg);
+    transition: background-color 1s;
+}
+/* .book-list li{
+    background-color: aqua;
+}
+/* .fluid-grid{
+    background-color: azure;
+} */
+/* .book-list li{
+        display: grid;
+        justify-items: center;
+        text-align: center;
+
+        padding: 1em;
+        border: 2px solid rgb(17, 30, 170);
+        background-color: rgb(183, 28, 71);
+        
+
+    } */
